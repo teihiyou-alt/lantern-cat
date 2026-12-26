@@ -1,0 +1,8 @@
+# 白名单写法：默认忽略所有文件，只跟踪下面列出的这些。
+# 以后新增需要提交的文件，在这里加一行，例如：!/LICENSE
+/*
+
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
